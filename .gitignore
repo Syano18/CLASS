@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Production build & TypeScript incremental cache
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# Environment secrets (NEVER commit real credentials)
+.env
+.env.local
+.env.*.local
+
+# Local encrypted SQLite vault & database files
+data/
+*.db
+*.db-shm
+*.db-wal
+*.db.enc
+*.db.enc.tmp
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor & OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
